@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "sheepdog/用户端虚拟机/这个部分主要是分布式业务的上层.md",
+                "file": "分布式存储细节/扩容设计思想.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "这个部分主要是分布式业务的上层"
+              "title": "扩容设计思想"
             }
           }
         ]
@@ -186,10 +186,14 @@
       "bases:新建数据库": false
     }
   },
-  "active": "b92805cd98f7dd56",
+  "active": "50c2d1298733ffeb",
   "lastOpenFiles": [
-    "sheepdog/Sheepdog 项目简介.md",
+    "设计模式",
+    "分布式存储细节/分布式对象存储.md",
+    "分布式存储细节/扩容设计思想.md",
+    "文件系统结构/文件系统.md",
     "sheepdog/用户端虚拟机/这个部分主要是分布式业务的上层.md",
+    "sheepdog/Sheepdog 项目简介.md",
     "RDMA面试.md",
     "sheepdog/用户端虚拟机",
     "HomeObject/介绍.md",
@@ -214,10 +218,6 @@
     "八股文/variant & visit.md",
     "八股文/八股文索引.md",
     "八股文/无锁队列、原子操作、CAS.md",
-    "八股文/enable_shared_from_this、weak_ptr、mutable、编译链接.md",
-    "八股文/互斥锁、拷贝构造、内存泄漏.md",
-    "八股文/IO 多路复用.md",
-    "fastblock/内存池设计.md",
     "CQUPT_Raft",
     "八股文",
     "未命名.base",
