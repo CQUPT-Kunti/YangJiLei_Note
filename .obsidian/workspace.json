@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "分布式存储细节/扩容设计思想.md",
+                "file": "设计模式/创建型模式.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "扩容设计思想"
+              "title": "创建型模式"
             }
           }
         ]
@@ -186,11 +186,16 @@
       "bases:新建数据库": false
     }
   },
-  "active": "50c2d1298733ffeb",
+  "active": "b92805cd98f7dd56",
   "lastOpenFiles": [
+    "设计模式/高频面试模式.md",
+    "设计模式/结构型模式.md",
+    "设计模式/行为型模式.md",
+    "设计模式/ALL 设计模式.md",
+    "设计模式/创建型模式.md",
+    "分布式存储细节/扩容设计思想.md",
     "设计模式",
     "分布式存储细节/分布式对象存储.md",
-    "分布式存储细节/扩容设计思想.md",
     "文件系统结构/文件系统.md",
     "sheepdog/用户端虚拟机/这个部分主要是分布式业务的上层.md",
     "sheepdog/Sheepdog 项目简介.md",
@@ -214,17 +219,12 @@
     "README.md",
     "RDMA 索引.md",
     "RDMA struct.md",
-    "fastblock/SPDK.md",
-    "八股文/variant & visit.md",
-    "八股文/八股文索引.md",
-    "八股文/无锁队列、原子操作、CAS.md",
     "CQUPT_Raft",
     "八股文",
     "未命名.base",
     "未命名.canvas",
     "未命名 1.canvas",
     "模版",
-    "fastblock",
-    "块存储"
+    "fastblock"
   ]
 }
