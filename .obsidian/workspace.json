@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "e7e6973e19030df7",
+        "id": "162644e0319e986f",
         "type": "tabs",
         "children": [
           {
-            "id": "595aafa796fd3d00",
+            "id": "b53f1cc22b6dbe66",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "分布式存储细节/分布式块存储和文件存储.md",
+                "file": "文件系统结构/单机文件系统的一次文件写入.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "分布式块存储和文件存储"
+              "title": "单机文件系统的一次文件写入"
             }
           }
         ]
@@ -186,10 +186,13 @@
       "bases:新建数据库": false
     }
   },
-  "active": "595aafa796fd3d00",
+  "active": "b53f1cc22b6dbe66",
   "lastOpenFiles": [
-    "分布式存储细节/扩容设计思想.md",
+    "文件系统结构/文件系统.md",
+    "文件系统结构/单机文件系统的一次文件写入.md",
+    "HomeObject/介绍.md",
     "分布式存储细节/分布式块存储和文件存储.md",
+    "分布式存储细节/扩容设计思想.md",
     "分布式存储细节/分布式对象存储.md",
     "BeeGFS/需要看的.md",
     "BeeGFS",
@@ -201,12 +204,10 @@
     "设计模式/行为型模式.md",
     "设计模式/ALL 设计模式.md",
     "设计模式",
-    "文件系统结构/文件系统.md",
     "sheepdog/用户端虚拟机/这个部分主要是分布式业务的上层.md",
     "sheepdog/Sheepdog 项目简介.md",
     "RDMA面试.md",
     "sheepdog/用户端虚拟机",
-    "HomeObject/介绍.md",
     "sheepdog",
     "InfiniStore/传输方式.md",
     "HomeObject",
@@ -219,7 +220,6 @@
     "fastblock/RDMA基础.md",
     "fastblock/RDMA Rpc 框架.md",
     "fastblock/RDMA 文件说明.md",
-    "fastblock/RDMA 设计.md",
     "CQUPT_Raft",
     "八股文",
     "未命名.base",
